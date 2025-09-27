@@ -1,0 +1,7 @@
+torch
+transformers
+openai
+huggingface-hub
+python-dotenv
+rich
+bitsandbytes
